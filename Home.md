@@ -8,5 +8,5 @@ Estamos trabajando en un sistema para poder reservar cuartos para trabajar y pod
 El sistema de prioridad funciona de una manera sencilla, al momento de hacer una reserva se tienen un tiempo de espera de confirmación, si en este tiempo de espera alguien con mas prioridad hace la misma reserva, entonces el cuarto o material se le dará a esta persona. Esto es para casos donde esta lleno el DreamLab y se tiene que revisar que personas lo necesitan mas en el momento. Hay varias maneras de conseguir prioridad para reservar tu cuarto, las mas sencillas siendo la razón por la cual reservas el cuarto, por ejemplo alguien que esta reservando para un proyecto de la escuela tendrá una prioridad mas alta que alguien que reservo para un proyecto personal. También se consigue prioridad por la puntualidad que se tiene, el tiempo que llevas usando el sistema, la importancia del proyecto, etc.
 
 ## Notion
-[Notion](https://phrygian-duck-b81.notion.site/Techwise-Solutions-ea8fc0e3a6ac426e82986c4c5b15b226?pvs=4)
+[Techwise Notion](https://phrygian-duck-b81.notion.site/Techwise-Solutions-ea8fc0e3a6ac426e82986c4c5b15b226?pvs=4)
 
