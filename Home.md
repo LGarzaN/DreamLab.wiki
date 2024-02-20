@@ -1,4 +1,4 @@
-## Bienvenido a la DreamLab Wiki!
+## Welcome to DreamLab's Wiki!
 
 ### About
 We are working on a system to reserve rooms for work and to use DreamLab tools. There is a special system in place for reservations to be made efficiently and quickly. The reservations work with a priority system, with the reservation you can ask for DreamLab tools which you will be using so in the moment of your reservation you will know the room in which everything is prepared for you to start working.
