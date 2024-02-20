@@ -1,5 +1,4 @@
 ## Bienvenido a la DreamLab Wiki!
-Aquí se explica un poco sobre lo que estamos haciendo en el proyecto de DreamLab.
 
 ### About
 Estamos trabajando en un sistema para poder reservar cuartos para trabajar y poder usar las herramientas de DreamLab, se tiene un sistema especial para que las reservaciones se puedan hacer de una manera eficiente y rápida. En este sistema se pueden pedir las herramientas que vas a utilizar, se tiene un sistema de prioridad y te avisa el cuarto exacto en el cual es tu reserva, este cuarto ya tendrá las herramientas que se pidieron al momento de la reserva.
